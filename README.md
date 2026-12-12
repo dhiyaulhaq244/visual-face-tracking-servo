@@ -94,7 +94,16 @@ The dashboard displays:
 
 ## Project Demonstration
 
-[Watch Face Tracking Demo](assets/videos/face_tracking_demo.mp4)
+### Dashboard Interface
+
+![Left Dashboard](assets/Screenshot%20left.png)
+
+![Right Dashboard](assets/Screenshot%20right.png)
+
+### Video Demonstration
+
+[Watch Project Demonstration](assets/demonstration_video.mp4)
+
 
 ## Project Category
 
