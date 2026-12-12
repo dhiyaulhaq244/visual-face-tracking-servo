@@ -92,6 +92,10 @@ The dashboard displays:
 - Camera frame rate (FPS).
 - Serial connection status.
 
+## Project Demonstration
+
+[Watch Face Tracking Demo](assets/videos/face_tracking_demo.mp4)
+
 ## Project Category
 
 Computer Vision | Embedded Systems | Robotics
