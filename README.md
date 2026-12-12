@@ -68,7 +68,7 @@ Before running the program, configure the following parameters in the Python sou
 ```python
 SERIAL_PORT = "COM10"
 BAUD_RATE = 9600
-NIM = "YOUR_STUDENT_ID"
+NIM = "20240120065"
 ```
 
 Make sure the serial port matches your microcontroller connection.
