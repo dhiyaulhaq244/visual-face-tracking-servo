@@ -96,9 +96,9 @@ The dashboard displays:
 
 ### Dashboard Interface
 
-![Left Dashboard](assets/Screenshot%20left.png)
+![Left Dashboard](assets/Screenshot_left.png)
 
-![Right Dashboard](assets/Screenshot%20right.png)
+![Right Dashboard](assets/Screenshot_right.png)
 
 ### Video Demonstration
 
